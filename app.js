@@ -1,7 +1,4 @@
-
-// =========================
-// 1. DATA MAHASISWA
-// =========================
+// 1. DATA MAHASISWA AWAL
 
 let students = [
     {
@@ -37,9 +34,7 @@ let students = [
 ];
 
 
-// =========================
 // 2. MENGAMBIL ELEMENT HTML
-// =========================
 
 const studentForm = document.getElementById("studentForm");
 const studentTable = document.getElementById("studentTable");
@@ -54,9 +49,7 @@ let currentPage = 1;
 const rowsPerPage = 5;
 
 
-// =========================
 // 3. MENAMPILKAN DATA
-// =========================
 
 function displayStudents() {
 
@@ -124,9 +117,7 @@ function displayStudents() {
 }
 
 
-// =========================
 // 4. PAGINATION
-// =========================
 
 function displayPagination(totalPages) {
 
@@ -152,9 +143,7 @@ function displayPagination(totalPages) {
 }
 
 
-// =========================
 // 5. TAMBAH DAN EDIT DATA
-// =========================
 
 studentForm.addEventListener("submit", function(event) {
 
@@ -210,9 +199,7 @@ studentForm.addEventListener("submit", function(event) {
 });
 
 
-// =========================
 // 6. EDIT DAN DELETE DATA
-// =========================
 
 studentTable.addEventListener("click", function(event) {
 
@@ -261,9 +248,7 @@ studentTable.addEventListener("click", function(event) {
 });
 
 
-// =========================
 // 7. SEARCH DATA
-// =========================
 
 searchInput.addEventListener("input", function() {
     currentPage = 1;
@@ -271,9 +256,7 @@ searchInput.addEventListener("input", function() {
 });
 
 
-// =========================
 // 8. RESET DAN BATAL
-// =========================
 
 cancelBtn.addEventListener("click", function() {
     studentForm.reset();
@@ -285,8 +268,6 @@ resetBtn.addEventListener("click", function() {
 });
 
 
-// =========================
 // 9. MENAMPILKAN DATA AWAL
-// =========================
 
 displayStudents();
